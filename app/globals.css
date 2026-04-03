@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-base: var(--bg-base);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-surface-solid: var(--bg-surface-solid);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-border-color: var(--border-color);
+  --color-accent-from: var(--accent-from);
+  --color-accent-to: var(--accent-to);
+  --color-nav-bg: var(--nav-bg);
+}
+
+:root, .theme-dark {
+  /* 1. Purple / Blue (DEFAULT) */
+  --bg-base: #09090b;
+  --bg-surface: rgba(255, 255, 255, 0.05);
+  --bg-surface-solid: #18181b;
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+  --border-color: rgba(255, 255, 255, 0.1);
+  --accent-from: #a855f7;
+  --accent-to: #3b82f6;
+  --nav-bg: rgba(9, 9, 11, 0.9);
+}
+
+.theme-green {
+  /* 2. Green / Cyan */
+  --bg-base: #022c22;
+  --bg-surface: rgba(255, 255, 255, 0.05);
+  --bg-surface-solid: #064e3b;
+  --text-primary: #ffffff;
+  --text-secondary: #a7f3d0;
+  --border-color: rgba(255, 255, 255, 0.1);
+  --accent-from: #10b981;
+  --accent-to: #06b6d4;
+  --nav-bg: rgba(2, 44, 34, 0.9);
+}
+
+.theme-orange {
+  /* 3. Orange / Red */
+  --bg-base: #2a0a0a;
+  --bg-surface: rgba(255, 255, 255, 0.05);
+  --bg-surface-solid: #450a0a;
+  --text-primary: #ffffff;
+  --text-secondary: #fecaca;
+  --border-color: rgba(255, 255, 255, 0.1);
+  --accent-from: #f97316;
+  --accent-to: #ef4444;
+  --nav-bg: rgba(42, 10, 10, 0.9);
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+}
+
+@layer utilities {
+  .hide-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+  }
+}
